@@ -1,7 +1,7 @@
 # webmcp-fieldbook
 Implementation findings, architectural observations and open interoperability questions from building with WebMCP.
 
-Kriss Baldovino · Ziola · July–December 2026
+*Kriss Baldovino · Ziola · July–December 2026*
 
 This Fieldbook documents observations from six months of building and testing WebMCP across independent-origin providers, browser consumers and multiple model families.
 
@@ -9,7 +9,7 @@ Its focus is not individual applications, but the interoperability conditions th
 
 The entries distinguish observed behavior, implementation findings, architectural implications and outstanding questions. They are intended as a practical resource for builders and contributors to the emerging agentic web.
 
-**Section	and Focus**
+# Section	and Focus
 * [01 — Discovery](docs/01-discovery.md)	Runtime availability, origin boundaries, tool registration, readiness
 * [02 — Invocation](docs/02-invocation.md) API compatibility, argument representation, schemas, result normalization
 * [03 — Navigation](docs/03-navigation.md) Cross-origin journeys, document identity, canonical origins, consumer deployment models
