@@ -1,4 +1,4 @@
-# WebMCP InterOp Fieldbook
+# WebMCP Interoperability Fieldbook
 Implementation findings, architectural observations and open interoperability questions from building with WebMCP.
 
 *Kriss Baldovino · Ziola · July–December 2026*
@@ -25,5 +25,17 @@ Observations are scoped to the browser versions, runtime configurations and expe
 
 This is a living document.
 
-# License
-The published documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)
+# LICENSE
+Copyright © 2026 Kriss Baldovino / Ziola.
+
+The published documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+## Discussion and contributions
+
+Additional observations, reproducible counterexamples, alternative approaches and relevant specification proposals are welcome through the issue tracker.
+
+## Suggested citation
+
+Kriss Baldovino (2026). WebMCP Interoperability Fieldbook. Ziola.
+https://github.com/zioladev/webmcp-fieldbook
