@@ -11,7 +11,7 @@ The entries distinguish observed behavior, implementation findings, architectura
 
 **Section	and Focus**
 * [01 — Discovery](docs/01-discovery.md)	Runtime availability, origin boundaries, tool registration, readiness
-* [02 — Invocation](docs/02-invocation.md) Invocation	API compatibility, argument representation, schemas, result normalization
+* [02 — Invocation](docs/02-invocation.md) API compatibility, argument representation, schemas, result normalization
 * [03 — Navigation](docs/03-navigation.md) Cross-origin journeys, document identity, canonical origins, consumer deployment models
 * [04 — Adaptation](docs/04-adaptation.md) Heterogeneous tool contracts, model differences, incomplete requests
 * [05 — Execution](docs/05-execution.md)	Authorization boundaries, invocation lifetime, material-term changes
@@ -20,10 +20,9 @@ The entries distinguish observed behavior, implementation findings, architectura
 * [08 — Open Questions](docs/08-open-questions.md) Outstanding interoperability problems and opportunities
 
 
-About the findings
+# About the findings
 Observations are scoped to the browser versions, runtime configurations and experimental conditions under which they were encountered. Architectural implications are presented as considerations, not established protocol requirements.
 
 This is a living document.
 
-License
-CC BY 4.0 attribution and license information.
+# License
