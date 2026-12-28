@@ -30,6 +30,14 @@ Observations are scoped to the browser versions, runtime configurations and expe
 
 This is a living document.
 
+## About the evidence
+These findings are drawn from experimental implementations, controlled tests and practical development experience.
+
+The Fieldbook is an editorial collection of those observations, rather than a complete archive of the underlying experiments.
+Some implementations and associated research records remain private.
+
+Selected public implementation references and reproducible examples may be added as the Fieldbook develops.
+
 ## Discussion and contributions
 
 Additional observations, reproducible counterexamples, alternative approaches and relevant specification proposals are welcome through the issue tracker.
