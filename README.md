@@ -52,7 +52,7 @@ https://github.com/zioladev/webmcp-fieldbook
 
 --- 
 
-3### License
+#### License
 
 *The WebMCP Interoperability Fieldbook is licensed under the
 [Creative Commons Attribution 4.0 International License](LICENSE)
