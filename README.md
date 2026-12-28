@@ -34,7 +34,7 @@ Additional observations, reproducible counterexamples, alternative approaches an
 Kriss Baldovino (2026). WebMCP Interoperability Fieldbook. Ziola.
 https://github.com/zioladev/webmcp-fieldbook
 
-## LICENSE
+### LICENSE
 Copyright © 2026 Kriss Baldovino / Ziola.
 
 The published documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
