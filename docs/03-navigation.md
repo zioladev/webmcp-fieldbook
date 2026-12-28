@@ -94,8 +94,16 @@ independently establish native WebMCP interoperability.
 
 ### Scope
 
-Cross-window experiments were conducted in Chrome, Edge and Firefox.
-Equivalent behavior was not established for Safari or mobile browsers.
+### Scope
+
+Cross-window experiments were conducted in Chrome, Edge and
+Firefox using a provider-supported communication mechanism.
+
+These experiments demonstrated page-level interoperability,
+not native cross-origin WebMCP invocation.
+
+Equivalent behavior was not established for Safari or
+mobile browsers.
 
 ---
 
