@@ -26,3 +26,4 @@ Observations are scoped to the browser versions, runtime configurations and expe
 This is a living document.
 
 # License
+The published documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)
