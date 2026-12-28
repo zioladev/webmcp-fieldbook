@@ -18,3 +18,12 @@ The entries distinguish observed behavior, implementation findings, architectura
 * [06 — Outcome Verification](docs/06-outcome-verification.md)	Uncertainty, execution evidence, completion criteria
 * [07 — Conformance](docs/07-conformance.md)	Failure attribution, equivalent trajectories, qualifying evidence
 * [08 — Open Questions](docs/08-open-questions.md) Outstanding interoperability problems and opportunities
+
+
+About the findings
+Observations are scoped to the browser versions, runtime configurations and experimental conditions under which they were encountered. Architectural implications are presented as considerations, not established protocol requirements.
+
+This is a living document.
+
+License
+CC BY 4.0 attribution and license information.
