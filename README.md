@@ -50,13 +50,10 @@ Additional observations, reproducible counterexamples, alternative approaches an
 Kriss Baldovino (2026). WebMCP Interoperability Fieldbook. Ziola.
 https://github.com/zioladev/webmcp-fieldbook
 
+--- 
+
 ### License
 
 The WebMCP Interoperability Fieldbook is licensed under the
 [Creative Commons Attribution 4.0 International License](LICENSE)
-(CC BY 4.0).
-
-Please retain attribution when sharing or adapting this work. Copyright © 2026 Kriss Baldovino / Ziola.
-
-The published documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
-https://creativecommons.org/licenses/by/4.0/
+(CC BY 4.0). Please retain attribution when sharing or adapting this work. Copyright © 2026 Kriss Baldovino / Ziola.
