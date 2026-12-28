@@ -44,7 +44,7 @@ Additional observations, reproducible counterexamples, alternative approaches an
 
 --- 
 
-#### License
+### License
 
 *The WebMCP Interoperability Fieldbook is licensed under the
 [Creative Commons Attribution 4.0 International License](LICENSE)
