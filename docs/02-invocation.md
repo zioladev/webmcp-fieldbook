@@ -10,6 +10,12 @@ and execution.
 Some of these differences become particularly consequential when tools
 perform actions that change external state.
 
+### Tested scope
+
+Compatibility experiments included Chrome versions 146, 154, 158 and 160 during December 2026.
+
+Observed behavior is specific to the browser configurations and invocation interfaces exercised during those experiments.
+
 ## 02.01 — Discovery and invocation interfaces can evolve independently
 
 ### Observation
