@@ -42,14 +42,6 @@ Selected public implementation references and reproducible examples may be added
 
 Additional observations, reproducible counterexamples, alternative approaches and relevant specification proposals are welcome through the issue tracker.
 
-
----
-
-### Suggested citation
-
-Kriss Baldovino (2026). WebMCP Interoperability Fieldbook. Ziola.
-https://github.com/zioladev/webmcp-fieldbook
-
 --- 
 
 #### License
