@@ -12,7 +12,8 @@ perform actions that change external state.
 
 ### Tested scope
 
-Compatibility experiments included Chrome versions 146, 154, 158 and 160 during December 2026.
+Compatibility regression testing included Chrome for Testing versions 146 through 160 during December 2026, using scripted
+model responses.
 
 Observed behavior is specific to the browser configurations and invocation interfaces exercised during those experiments.
 
