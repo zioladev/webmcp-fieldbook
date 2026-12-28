@@ -1,3 +1,5 @@
+![WebMCP Interoperability Fieldbook](./WebMCP%20Interoperability%20Fieldbook.png)
+
 # WebMCP Interoperability Fieldbook
 Implementation findings, architectural observations and open interoperability questions from building with WebMCP.
 
