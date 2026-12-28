@@ -94,8 +94,6 @@ independently establish native WebMCP interoperability.
 
 ### Scope
 
-### Scope
-
 Cross-window experiments were conducted in Chrome, Edge and
 Firefox using a provider-supported communication mechanism.
 
