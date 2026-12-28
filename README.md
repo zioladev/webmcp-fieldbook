@@ -1,4 +1,4 @@
-# webmcp-fieldbook
+# WebMCP InterOp Fieldbook
 Implementation findings, architectural observations and open interoperability questions from building with WebMCP.
 
 *Kriss Baldovino · Ziola · July–December 2026*
