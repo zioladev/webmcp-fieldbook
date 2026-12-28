@@ -14,14 +14,14 @@ The entries distinguish observed behavior, implementation findings, architectura
 # Index
 | Section | Focus|
 | :-- | :-- | 
-| [01 — Discovery](docs/01-discovery.md)	| Runtime availability, origin boundaries, tool registration, readiness |
-| [02 — Invocation](docs/02-invocation.md) | API compatibility, argument representation, schemas, result normalization |
-| [03 — Navigation](docs/03-navigation.md) | Cross-origin journeys, document identity, canonical origins, consumer deployment models |
-| [04 — Adaptation](docs/04-adaptation.md) | Heterogeneous tool contracts, model differences, incomplete requests |
-| [05 — Execution](docs/05-execution.md)	| Authorization boundaries, invocation lifetime, material-term changes |
-| [06 — Outcome Verification](docs/06-outcome-verification.md)	| Uncertainty, execution evidence, completion criteria |
-| [07 — Conformance](docs/07-conformance.md)	| Failure attribution, equivalent trajectories, qualifying evidence |
-| [08 — Open Questions](docs/08-open-questions.md) | Outstanding interoperability problems and opportunities |
+| [01 Discovery](docs/01-discovery.md)	| Runtime availability, origin boundaries, tool registration, readiness |
+| [02 Invocation](docs/02-invocation.md) | API compatibility, argument representation, schemas, result normalization |
+| [03 Navigation](docs/03-navigation.md) | Cross-origin journeys, document identity, canonical origins, consumer deployment models |
+| [04 Adaptation](docs/04-adaptation.md) | Heterogeneous tool contracts, model differences, incomplete requests |
+| [05 Execution](docs/05-execution.md)	| Authorization boundaries, invocation lifetime, material-term changes |
+| [06 Outcome Verification](docs/06-outcome-verification.md) | Uncertainty, execution evidence, completion criteria |
+| [07 Conformance](docs/07-conformance.md)	| Failure attribution, equivalent trajectories, qualifying evidence |
+| [08 Open Questions](docs/08-open-questions.md) | Outstanding interoperability problems and opportunities |
 
 ---
 
