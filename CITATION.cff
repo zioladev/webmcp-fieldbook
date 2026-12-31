@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference the WebMCP Interoperability Fieldbook, please cite it using the metadata below."
+title: "WebMCP Interoperability Fieldbook"
+authors:
+  - given-names: "Kriss"
+    family-names: "Baldovino"
+url: "https://github.com/zioladev/webmcp-fieldbook"
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "WebMCP Interoperability Fieldbook"
+  authors:
+    - given-names: "Kriss"
+      family-names: "Baldovino"
+  year: 2026
+  url: "https://github.com/zioladev/webmcp-fieldbook"
