@@ -33,6 +33,8 @@ This is a living document.
 ## About the evidence
 These findings are drawn from experimental implementations, controlled tests and practical development experience.
 
+These observations were gathered across multiple WebMCP implementations between July and December 2026. AI assistance was used to organize the accumulated notes and cross-check observations against implementation code, test results and development records across public and private repositories.
+
 The Fieldbook is an editorial collection of those observations, rather than a complete archive of the underlying experiments.
 Some implementations and associated research records remain private.
 
