@@ -31,7 +31,7 @@ Observations are scoped to the browser versions, runtime configurations and expe
 This is a living document.
 
 ## About the evidence
-The Fieldbook draws on experimental implementations, controlled tests and practical development experience across multiple WebMCP builds between July and December 2026. AI assistance was used to organize the accumulated notes and cross-check findings against implementation code, test results and development records in public and private repositories.
+This Fieldbook draws on my experimental implementations, controlled tests and practical development experience across multiple WebMCP builds between July and December 2026. AI assistance was used to organize my notes and cross-check findings against the implementation code, test results and development records in both my public and private repositories.
 
 This is an editorial collection, not a complete experimental archive. Some underlying implementations and research records remain private. Selected public implementation references and reproducible examples may be added as the Fieldbook develops.
 
