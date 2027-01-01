@@ -91,6 +91,8 @@ the material terms under which a consequential action is permitted.
 
 Exactly which terms are material depends on the nature of the action.
 
+See the experiment [I said pickup.](../experiments/i-said-pickup/README.md) for a practical example.
+
 ---
 
 ## 05.03 — Authorization authority should remain distinguishable from orchestration

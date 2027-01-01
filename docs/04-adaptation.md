@@ -134,6 +134,8 @@ A proposed value is not necessarily an authorized value.
 The ability to construct a reasonable proposal should not be confused
 with permission to execute it.
 
+See the experiment [I said pickup.](../experiments/i-said-pickup/README.md) for a practical example.
+
 ---
 
 ## 04.04 — Adaptation should preserve the original request

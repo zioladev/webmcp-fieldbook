@@ -9,6 +9,7 @@ This is a companion to the [Fieldbook](../README.md), not a second set of resear
 | Experiment | What it explores | Related findings |
 | :--- | :--- | :--- |
 | [Who authorized the pony?](who-authorized-the-pony/README.md) | Independent evidence, artifact integrity and the difference between a mismatch and an unreadable file. | [06.06, 06.07](../docs/06-outcome-verification.md) |
+| [I said pickup.](i-said-pickup/README.md) | Purpose-sensitive disclosure, optional arguments and an unchosen fulfillment option. | [04.03](../docs/04-adaptation.md#0403--an-incomplete-request-is-not-necessarily-an-unfulfillable-request), [05.02](../docs/05-execution.md#0502--permission-to-invoke-is-not-authorization-of-material-terms) |
 
 ## Share an experiment
 
