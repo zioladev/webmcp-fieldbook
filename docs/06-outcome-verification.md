@@ -286,6 +286,8 @@ of the component that originally reported it?
 See [07 — Conformance](07-conformance.md) for related considerations
 when evaluating execution evidence.
 
+See the experiment [Who authorized the pony?](../experiments/who-authorized-the-pony/README.md) for a practical example.
+
 ---
 
 ## 06.07 — Observable execution does not require unrestricted disclosure
@@ -324,6 +326,8 @@ retention or disclosure of transaction contents.
 
 Transparency of execution does not inherently require
 transparency of every underlying data value.
+
+See the experiment [Who authorized the pony?](../experiments/who-authorized-the-pony/README.md) for a practical example.
 
 ---
 

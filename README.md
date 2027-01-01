@@ -25,6 +25,12 @@ Its focus is not individual applications, but the interoperability conditions th
 
 ---
 
+## Experiments and reproducible examples
+
+The [experiments](experiments/README.md) are a practical companion to the Fieldbook: small builds, demonstrations and counterexamples that explore the principles in action. Contributions are welcome through pull requests, including examples from adjacent agentic systems.
+
+---
+
 ## About the findings
 Observations are scoped to the browser versions, runtime configurations and experimental conditions under which they were encountered. Architectural implications are presented as considerations, not established protocol requirements.
 
